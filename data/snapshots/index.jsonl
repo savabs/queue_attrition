@@ -761,3 +761,10 @@
 {"captured_at": "2026-12-16T19:57:26+00:00", "iso": "SPP", "status": "unchanged", "rows": 3082, "digest": "3acb67e916413666", "path": null, "error": null}
 {"captured_at": "2026-12-16T19:57:26+00:00", "iso": "PJM", "status": "fail", "error": "ValueError: api_key must be provided or set in PJM_API_KEY env var", "rows": 0, "digest": null, "path": null}
 {"captured_at": "2026-12-16T19:57:26+00:00", "iso": "ERCOT", "status": "unchanged", "rows": 1747, "digest": "527f90e8a92baa43", "path": null, "error": null}
+{"captured_at": "2026-12-17T16:42:31+00:00", "iso": "MISO", "status": "new", "rows": 4127, "digest": "38e85e7a2b0d06cf", "path": "MISO/2026-12-17_38e85e7a2b0d06cf.csv", "error": null}
+{"captured_at": "2026-12-17T16:42:31+00:00", "iso": "NYISO", "status": "fail", "error": "RuntimeError: GET https://www.nyiso.com/documents/20142/1407078/NYISO-Interconnection-Queue.xlsx failed: <Response [202]>", "rows": 0, "digest": null, "path": null}
+{"captured_at": "2026-12-17T16:42:31+00:00", "iso": "CAISO", "status": "unchanged", "rows": 2278, "digest": "fe0a22e0e3c3ae33", "path": null, "error": null}
+{"captured_at": "2026-12-17T16:42:31+00:00", "iso": "ISONE", "status": "new", "rows": 1751, "digest": "3939c97685257996", "path": "ISONE/2026-12-17_3939c97685257996.csv", "error": null}
+{"captured_at": "2026-12-17T16:42:31+00:00", "iso": "SPP", "status": "new", "rows": 3083, "digest": "161faac5f40382d1", "path": "SPP/2026-12-17_161faac5f40382d1.csv", "error": null}
+{"captured_at": "2026-12-17T16:42:31+00:00", "iso": "PJM", "status": "fail", "error": "ValueError: api_key must be provided or set in PJM_API_KEY env var", "rows": 0, "digest": null, "path": null}
+{"captured_at": "2026-12-17T16:42:31+00:00", "iso": "ERCOT", "status": "unchanged", "rows": 1747, "digest": "527f90e8a92baa43", "path": null, "error": null}
